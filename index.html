@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SoundPad</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <h1>SoundPad</h1>
+          <p id="status">12 pads ready</p>
+        </div>
+        <div class="actions">
+          <button id="stopAll" class="ghost" type="button" title="Stop all sounds">■</button>
+          <button id="clearAll" class="ghost" type="button" title="Clear saved sounds">Clear</button>
+        </div>
+      </header>
+
+      <section id="pads" class="pad-grid" aria-label="Sound pads"></section>
+    </main>
+
+    <template id="padTemplate">
+      <article class="pad" tabindex="0">
+        <button class="hit" type="button">
+          <span class="progress-fill"></span>
+          <span class="number"></span>
+          <span class="name">Drop audio</span>
+          <span class="bottom-row">
+            <span class="meta">Click to choose</span>
+            <span class="remaining">--:--</span>
+          </span>
+        </button>
+        <input class="file" type="file" accept="audio/*">
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
