@@ -23,20 +23,26 @@
       <section id="pads" class="pad-grid" aria-label="Sound pads"></section>
     </main>
 
-    <template id="padTemplate">
-      <article class="pad" tabindex="0">
-        <button class="hit" type="button">
-          <span class="progress-fill"></span>
-          <span class="number"></span>
-          <span class="name">Drop audio</span>
-          <span class="bottom-row">
-            <span class="meta">Click to choose</span>
-            <span class="remaining">--:--</span>
-          </span>
-        </button>
-        <input class="file" type="file" accept="audio/*">
-      </article>
-    </template>
+<template id="padTemplate">
+  <article class="pad" tabindex="0">
+    <button class="hit" type="button">
+      <span class="progress-fill"></span>
+      <span class="number"></span>
+      <span class="name">Drop audio</span>
+      <span class="bottom-row">
+        <span class="meta">Click to choose</span>
+        <span class="remaining">--:--</span>
+      </span>
+    </button>
+
+    <div class="pad-controls">
+      <button class="edit" type="button">Edit</button>
+      <button class="clear" type="button">Clear</button>
+    </div>
+
+    <input class="file" type="file" accept="audio/*" hidden>
+  </article>
+</template>
 
     <script src="app.js"></script>
   </body>
